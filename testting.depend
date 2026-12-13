@@ -1,0 +1,14 @@
+# depslib dependency file v1.0
+1797170668 source:c:\users\rigel\documents\stuta praktikum\testting\main.cpp
+	<iostream>
+	<limits>
+	"mll.h"
+
+1797170713 c:\users\rigel\documents\stuta praktikum\testting\mll.h
+	<string>
+
+1797170698 source:c:\users\rigel\documents\stuta praktikum\testting\mll.cpp
+	<iostream>
+	<iomanip>
+	"mll.h"
+
